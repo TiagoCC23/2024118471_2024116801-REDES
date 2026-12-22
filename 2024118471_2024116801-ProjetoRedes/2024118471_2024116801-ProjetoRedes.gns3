@@ -196,6 +196,87 @@
                 "x": 142,
                 "y": -136,
                 "z": 2
+            },
+            {
+                "drawing_id": "57a950b4-24c5-4615-a97a-c818a991919c",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"74\" height=\"26\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#3584e4\" fill-opacity=\"1.0\">10.50.15.1 </text></svg>",
+                "x": -70,
+                "y": -202,
+                "z": 2
+            },
+            {
+                "drawing_id": "e3bc6435-b6c9-4809-9c39-616750951a9e",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"71\" height=\"26\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#3584e4\" fill-opacity=\"1.0\">10.50.15.5</text></svg>",
+                "x": 60,
+                "y": -203,
+                "z": 2
+            },
+            {
+                "drawing_id": "2d81d8a2-2eab-47ee-9d44-d50595985968",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"71\" height=\"26\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#3584e4\" fill-opacity=\"1.0\">10.50.15.2</text></svg>",
+                "x": -286,
+                "y": -23,
+                "z": 2
+            },
+            {
+                "drawing_id": "3066f32f-3675-47bf-a7e4-121c37ba3903",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"74\" height=\"26\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#3584e4\" fill-opacity=\"1.0\">10.50.15.9 </text></svg>",
+                "x": -182,
+                "y": 11,
+                "z": 2
+            },
+            {
+                "drawing_id": "0aadf265-af60-483b-a23d-e26c3fb85a9b",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"71\" height=\"26\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#3584e4\" fill-opacity=\"1.0\">10.50.15.6</text></svg>",
+                "x": 276,
+                "y": -17,
+                "z": 2
+            },
+            {
+                "drawing_id": "87ff67ed-f23d-4a3d-ae0c-27585ff5e866",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"81\" height=\"26\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#3584e4\" fill-opacity=\"1.0\">10.50.15.10 </text></svg>",
+                "x": 159,
+                "y": 13,
+                "z": 2
+            },
+            {
+                "drawing_id": "1948d8dd-c42f-467b-a85c-8b8c7b3cf8b6",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"111\" height=\"26\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#9141ac\" fill-opacity=\"1.0\">Lo0: 10.50.255.1 </text></svg>",
+                "x": -26,
+                "y": -276,
+                "z": 2
+            },
+            {
+                "drawing_id": "c2e3549e-b8d7-42b3-b41b-ea4723303913",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"111\" height=\"26\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#9141ac\" fill-opacity=\"1.0\">Lo0: 10.50.255.3 </text></svg>",
+                "x": 346,
+                "y": 64,
+                "z": 2
+            },
+            {
+                "drawing_id": "774a0ff9-f20e-4933-8926-c049bd738470",
+                "locked": false,
+                "rotation": 0,
+                "svg": "<svg width=\"111\" height=\"26\"><text font-family=\"TypeWriter\" font-size=\"10.0\" font-weight=\"bold\" fill=\"#9141ac\" fill-opacity=\"1.0\">Lo0: 10.50.255.2 </text></svg>",
+                "x": -419,
+                "y": 64,
+                "z": 2
             }
         ],
         "links": [
@@ -442,8 +523,8 @@
                             "rotation": 0,
                             "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
                             "text": "e0/0",
-                            "x": 3,
-                            "y": 48
+                            "x": -5,
+                            "y": 51
                         },
                         "node_id": "f8396970-b6c1-4e45-94ee-8d1b8dd2a4db",
                         "port_number": 0
@@ -466,8 +547,8 @@
                             "rotation": 0,
                             "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
                             "text": "e0/1",
-                            "x": 63,
-                            "y": 48
+                            "x": 39,
+                            "y": 49
                         },
                         "node_id": "f8396970-b6c1-4e45-94ee-8d1b8dd2a4db",
                         "port_number": 1
@@ -1078,8 +1159,8 @@
                             "rotation": 0,
                             "style": "font-family: TypeWriter;font-size: 10.0;font-weight: bold;fill: #000000;fill-opacity: 1.0;",
                             "text": "e0/2",
-                            "x": 73,
-                            "y": 22
+                            "x": 78,
+                            "y": -5
                         },
                         "node_id": "f8396970-b6c1-4e45-94ee-8d1b8dd2a4db",
                         "port_number": 2
@@ -1398,7 +1479,7 @@
                     "console_http_path": "/",
                     "console_http_port": 80,
                     "console_resolution": "1024x768",
-                    "container_id": "0d2a5428310310b4d6762b4e0c292040b42b093c8908eda3d376d59bb09babfb",
+                    "container_id": "0b5c9989ec4a7e796ba9ac2d136d483435de2fa5c2b5761f83bee19b4f8db584",
                     "environment": null,
                     "extra_hosts": null,
                     "extra_volumes": [],
@@ -1441,7 +1522,7 @@
                     "console_http_path": "/",
                     "console_http_port": 80,
                     "console_resolution": "1024x768",
-                    "container_id": "de745662d24a230dd02278de56fbba192fe2fb103bd9f269fdda0850a8192f5f",
+                    "container_id": "6aa56e28454b54b18ec2f2179c519c8b05781fa0e06ba945e11578082f1002cf",
                     "environment": null,
                     "extra_hosts": null,
                     "extra_volumes": [],
@@ -1484,7 +1565,7 @@
                     "console_http_path": "/",
                     "console_http_port": 80,
                     "console_resolution": "1024x768",
-                    "container_id": "95c3117025e052c27dd119103038c6518ec8e6ab95efa07baf683337fbd60ce6",
+                    "container_id": "da8a124be326a679482637897ae838a571eb324ebe63dd3a90ead63d03af332d",
                     "environment": null,
                     "extra_hosts": null,
                     "extra_volumes": [],
@@ -1527,7 +1608,7 @@
                     "console_http_path": "/",
                     "console_http_port": 80,
                     "console_resolution": "1024x768",
-                    "container_id": "f4bef1b2976286b72a3d14fb6d4afad57150a03623022dc24904fc18bebcd1c1",
+                    "container_id": "a43acc5d4daa5bc14b046a33e7b3397c6611af2b4bdbf538ba6097178c39f7e0",
                     "environment": null,
                     "extra_hosts": null,
                     "extra_volumes": [],
@@ -1570,7 +1651,7 @@
                     "console_http_path": "/",
                     "console_http_port": 80,
                     "console_resolution": "1024x768",
-                    "container_id": "2aedf7e40abecca319e7e77026640ab9786ffa40df57bd127fc1ecf28dc9d4a0",
+                    "container_id": "d32dfc452f735d7198de235c119aab287b5ab63558c4c83d903616c14a2b99ac",
                     "environment": null,
                     "extra_hosts": null,
                     "extra_volumes": [],
@@ -1613,7 +1694,7 @@
                     "console_http_path": "/",
                     "console_http_port": 80,
                     "console_resolution": "1024x768",
-                    "container_id": "44156603760d9898550124039c035c572b0a6479a43e0763d4c6c06d9e3e762c",
+                    "container_id": "cea8321069a3fc990b191bb96c1f5c84689881cf9cc357e0207a728e55a02fe4",
                     "environment": null,
                     "extra_hosts": null,
                     "extra_volumes": [],
