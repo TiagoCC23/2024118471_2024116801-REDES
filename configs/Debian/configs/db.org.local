@@ -1,0 +1,23 @@
+$TTL    86400
+@       IN      SOA     server.org.local. admin.org.local. (
+                        2026122501  ; Serial
+                        3600        ; Refresh
+                        1800        ; Retry
+                        604800      ; Expire
+                        86400 )     ; Negative Cache TTL
+
+; Servidor autoritativo (aponta para o A, nunca para CNAME)
+@       IN      NS      server.org.local.
+
+; Registos A
+server IN	A	10.50.0.200
+edge   IN	A	10.50.255.1
+gw-v10 IN	A	10.50.0.129
+gw-v20 IN	A	10.50.0.1
+gw-v30 IN	A	10.50.0.193
+gw-v99 IN	A	10.50.0.225
+
+; Registos CNAME
+www    IN	CNAME	server.org.local.
+ns1    IN	CNAME	server.org.local.
+
