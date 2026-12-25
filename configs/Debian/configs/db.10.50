@@ -1,0 +1,20 @@
+$TTL    86400
+@       IN      SOA     server.org.local. admin.org.local. (
+                        2026122501  ; Serial
+                        3600        ; Refresh
+                        1800        ; Retry
+                        604800      ; Expire
+                        86400 )     ; Negative Cache TTL
+
+@       IN      NS      server.org.local.
+
+; PTR (10.50.0.0/20)-> O protcolo inverte para conseguir procurar pela árvore
+
+200.0	IN	PTR	server.org.local.
+129.0	IN	PTR	gw-v10.org.local.
+1.0	IN	PTR	gw-v20.org.local.
+
+193.0	IN	PTR	gw-v30.org.local.
+225.0	IN	PTR	gw-v99.org.local.
+;
+
