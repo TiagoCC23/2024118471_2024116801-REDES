@@ -1,0 +1,15 @@
+=== named-checkconf ===
+OK
+=== checkzone org.local ===
+zone org.local/IN: loaded serial 2026122501
+OK
+=== checkzone 50.10.in-addr.arpa ===
+zone 50.10.in-addr.arpa/IN: loaded serial 2026122501
+OK
+=== socket UDP 53 ===
+UNCONN 0      0                               10.50.0.200:53        0.0.0.0:*    users:(("named",pid=1531,fd=19))
+UNCONN 0      0                                 127.0.0.1:53        0.0.0.0:*    users:(("named",pid=1531,fd=16))
+UNCONN 0      0                                     [::1]:53           [::]:*    users:(("named",pid=1531,fd=21))
+UNCONN 0      0         [fe80::54fe:8dff:fedd:c9e2]%bond0:53           [::]:*    users:(("named",pid=1531,fd=23))
+UNCONN 0      0      [fe80::54fe:8dff:fedd:c9e2]%bond0.30:53           [::]:*    users:(("named",pid=1531,fd=25))
+

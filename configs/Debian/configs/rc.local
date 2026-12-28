@@ -1,0 +1,19 @@
+#!/bin/bash
+modprobe bonding
+modprobe 8021q
+
+ip link add name bond0 type bond mode active-backup miimon 100
+ip link set ens4 down
+ip link set ens5 down
+ip link set master bond0 dev ens4
+ip link set master bond0 dev ens5
+ip link set up dev bond0
+
+ip link add link bond0 name bond0.30 type vlan id 30
+ip addr add 10.50.0.200/27 dev bond0.30
+ip link set bond0.30 up
+ip route replace default via 10.50.0.193 dev bond0.30
+systemctl restart isc-dhcp-server
+
+exit 0
+

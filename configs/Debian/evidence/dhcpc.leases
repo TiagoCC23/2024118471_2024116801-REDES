@@ -1,0 +1,28 @@
+# The format of this file is documented in the dhcpd.leases(5) manual page.
+# This lease file was written by isc-dhcp-4.4.3-P1
+
+# authoring-byte-order entry is generated, DO NOT DELETE
+authoring-byte-order little-endian;
+
+lease 10.50.0.211 {
+  starts 4 2026/12/24 17:29:54;
+  ends 4 2026/12/24 17:39:54;
+  cltt 4 2026/12/24 17:29:54;
+  binding state active;
+  next binding state free;
+  rewind binding state free;
+  hardware ethernet 02:42:84:ef:8c:00;
+  uid "\001\002B\204\357\214\000";
+  set vendor-class-identifier = "udhcp 1.36.1";
+}
+lease 10.50.0.211 {
+  starts 4 2026/12/24 17:29:54;
+  ends 4 2026/12/24 17:39:54;
+  tstp 4 2026/12/24 17:39:54;
+  cltt 4 2026/12/24 17:29:54;
+  binding state free;
+  hardware ethernet 02:42:84:ef:8c:00;
+  uid "\001\002B\204\357\214\000";
+  set vendor-class-identifier = "udhcp 1.36.1";
+}
+

@@ -1,0 +1,10 @@
+zone "org.local" {
+	type master;
+	file "/etc/bind/db.org.local";
+};
+
+zone "50.10.in-addr.arpa"{
+	type master;
+	file "/etc/bind/db.10.50";
+};
+

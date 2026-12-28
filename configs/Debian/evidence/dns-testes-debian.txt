@@ -1,0 +1,117 @@
+=== dig A server ===
+
+; <<>> DiG 9.18.49-1~deb12u3-Debian <<>> @10.50.0.200 server.org.local
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; WARNING: .local is reserved for Multicast DNS
+;; You are currently testing what happens when an mDNS query is leaked to DNS
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 8890
+;; flags: qr aa rd ra; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+; COOKIE: 45c27e6fb67eae5e010000006b2eb8fa84f4401e7a3b2cef (good)
+;; QUESTION SECTION:
+;server.org.local.		IN	A
+
+;; ANSWER SECTION:
+server.org.local.	86400	IN	A	10.50.0.200
+
+;; Query time: 0 msec
+;; SERVER: 10.50.0.200#53(10.50.0.200) (UDP)
+;; WHEN: Fri Dec 25 18:42:02 UTC 2026
+;; MSG SIZE  rcvd: 89
+
+=== dig CNAME www ===
+
+; <<>> DiG 9.18.49-1~deb12u3-Debian <<>> @10.50.0.200 www.org.local
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; WARNING: .local is reserved for Multicast DNS
+;; You are currently testing what happens when an mDNS query is leaked to DNS
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 30676
+;; flags: qr aa rd ra; QUERY: 1, ANSWER: 2, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+; COOKIE: 6ce832ae1a037dfe010000006b2eb8fa13b9f3bf773a271a (good)
+;; QUESTION SECTION:
+;www.org.local.			IN	A
+
+;; ANSWER SECTION:
+www.org.local.		86400	IN	CNAME	server.org.local.
+server.org.local.	86400	IN	A	10.50.0.200
+
+;; Query time: 0 msec
+;; SERVER: 10.50.0.200#53(10.50.0.200) (UDP)
+;; WHEN: Fri Dec 25 18:42:02 UTC 2026
+;; MSG SIZE  rcvd: 107
+
+=== dig CNAME ns1 ===
+
+; <<>> DiG 9.18.49-1~deb12u3-Debian <<>> @10.50.0.200 ns1.org.local
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; WARNING: .local is reserved for Multicast DNS
+;; You are currently testing what happens when an mDNS query is leaked to DNS
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 27236
+;; flags: qr aa rd ra; QUERY: 1, ANSWER: 2, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+; COOKIE: b44b29b75021fb88010000006b2eb8fabbbcb74b99c31791 (good)
+;; QUESTION SECTION:
+;ns1.org.local.			IN	A
+
+;; ANSWER SECTION:
+ns1.org.local.		86400	IN	CNAME	server.org.local.
+server.org.local.	86400	IN	A	10.50.0.200
+
+;; Query time: 0 msec
+;; SERVER: 10.50.0.200#53(10.50.0.200) (UDP)
+;; WHEN: Fri Dec 25 18:42:02 UTC 2026
+;; MSG SIZE  rcvd: 107
+
+=== dig PTR .200 ===
+
+; <<>> DiG 9.18.49-1~deb12u3-Debian <<>> @10.50.0.200 -x 10.50.0.200
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 64533
+;; flags: qr aa rd ra; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+; COOKIE: 972f998dcaf7d825010000006b2eb8fa7ecbb1be1f5e2f40 (good)
+;; QUESTION SECTION:
+;200.0.50.10.in-addr.arpa.	IN	PTR
+
+;; ANSWER SECTION:
+200.0.50.10.in-addr.arpa. 86400	IN	PTR	server.org.local.
+
+;; Query time: 0 msec
+;; SERVER: 10.50.0.200#53(10.50.0.200) (UDP)
+;; WHEN: Fri Dec 25 18:42:02 UTC 2026
+;; MSG SIZE  rcvd: 111
+
+=== dig PTR .193 ===
+
+; <<>> DiG 9.18.49-1~deb12u3-Debian <<>> @10.50.0.200 -x 10.50.0.193
+; (1 server found)
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 52931
+;; flags: qr aa rd ra; QUERY: 1, ANSWER: 1, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1232
+; COOKIE: 869fd2b8b253bc1e010000006b2eb8fa1b56cf5ba4ce1e54 (good)
+;; QUESTION SECTION:
+;193.0.50.10.in-addr.arpa.	IN	PTR
+
+;; ANSWER SECTION:
+193.0.50.10.in-addr.arpa. 86400	IN	PTR	gw-v30.org.local.

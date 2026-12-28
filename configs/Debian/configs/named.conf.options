@@ -1,0 +1,23 @@
+acl "redes_internas"{
+	127.0.0.0/8;     // loopback do debian
+	10.50.0.128/26;  // Vlan 10 - Guest
+	10.50.0.0/25;    // Vlan 20 - Student
+	10.50.0.192/27;  // Vlan 30 - Desbian/Servidor
+	10.50.0.224/28;  // Vlan 99 - Management
+};
+options {
+	directory "/var/cache/bind";
+
+	 forwarders {
+	 	1.1.1.1;
+		8.8.8.8;
+	 };	
+	
+	recursion yes;
+	allow-query {redes_internas; };
+	allow-recursion{ redes_internas; };
+	dnssec-validation auto;
+
+	listen-on-v6 { any; };
+};
+

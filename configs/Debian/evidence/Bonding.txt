@@ -1,0 +1,27 @@
+Ethernet Channel Bonding Driver: v6.1.0-22-cloud-amd64
+
+Bonding Mode: fault-tolerance (active-backup)
+Primary Slave: None
+Currently Active Slave: ens4
+MII Status: up
+MII Polling Interval (ms): 100
+Up Delay (ms): 0
+Down Delay (ms): 0
+Peer Notification Delay (ms): 0
+
+Slave Interface: ens4
+MII Status: up
+Speed: 10000 Mbps
+Duplex: full
+Link Failure Count: 0
+Permanent HW addr: 0c:74:32:76:00:00
+Slave queue ID: 0
+
+Slave Interface: ens5
+MII Status: up
+Speed: 10000 Mbps
+Duplex: full
+Link Failure Count: 0
+Permanent HW addr: 0c:74:32:76:00:01
+Slave queue ID: 0
+

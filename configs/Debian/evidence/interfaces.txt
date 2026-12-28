@@ -1,0 +1,10 @@
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+ens4             UP             
+ens5             UP             
+ens6             DOWN           
+ens7             DOWN           
+ens8             DOWN           
+bond0            UP             fe80::54fe:8dff:fedd:c9e2/64 
+bond0.30@bond0   UP             10.50.0.200/27 fe80::54fe:8dff:fedd:c9e2/64 
+
+
