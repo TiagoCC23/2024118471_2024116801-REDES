@@ -7,7 +7,7 @@
 
 # Static config for eth0
 auto eth0
-iface eth0 inet static
+iface eth0 inet dhcp
 	address 10.50.0.141
 	netmask 255.255.255.192
 	gateway 10.50.0.129
