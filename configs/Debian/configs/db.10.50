@@ -16,5 +16,6 @@ $TTL    86400
 
 193.0	IN	PTR	gw-v30.org.local.
 225.0	IN	PTR	gw-v99.org.local.
+1.255	IN	PTR	edge.org.local.
 ;
 
