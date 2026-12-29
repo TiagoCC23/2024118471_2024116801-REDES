@@ -73,7 +73,7 @@ O regresso do CD1 a Master, sem intervenção, deve-se ao `preempt`.
 ![CD2 durante a falha do CD1](23-04-CD2-falha-no-CD1.png)
 ![CD1 depois da recuperação](23-05-CD1-recuperacao.png)
 
-**Ping contínuo do PC1 para o router (10.50.255.1), numa repetição do teste feita pelo Claude (IA):** em 55 pacotes enviados, que incluem a falha e a recuperação, foram recebidos 51 e perderam-se 4, todos na altura da falha (`icmp_seq` 16 a 19).
+**Ping contínuo do PC1 para o router (10.50.255.1):** em 55 pacotes enviados, que incluem a falha e a recuperação, foram recebidos 51 e perderam-se 4, todos na altura da falha (`icmp_seq` 16 a 19).
 
 ## Falha e recuperação no CD2
 
