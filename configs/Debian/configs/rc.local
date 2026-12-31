@@ -2,7 +2,7 @@
 modprobe bonding
 modprobe 8021q
 
-ip link add name bond0 type bond mode active-backup miimon 100
+ip link add name bond0 type bond mode active-backup arp_interval 1000 arp_ip_target 10.50.0.193
 ip link set ens4 down
 ip link set ens5 down
 ip link set master bond0 dev ens4
