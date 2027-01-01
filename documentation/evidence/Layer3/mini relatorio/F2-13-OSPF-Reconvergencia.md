@@ -1,5 +1,6 @@
 # F2-13: Reconvergência do OSPF com queda de uma ligação L3 (#38)
 
+
 ## Objetivo
 
 Desligar a ligação L3 entre o CD1 e o EdgeRouter (10.50.15.0/30) e medir quanto tempo o OSPF demora a usar o caminho alternativo, pelo CD2.
